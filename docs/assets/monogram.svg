@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <rect width="80" height="80" rx="5" fill="#17334d"/>
+  <path d="M5 5h70v70H5z" fill="none" stroke="#d6b77b" stroke-width="1"/>
+  <text x="40" y="49" text-anchor="middle" font-family="Georgia, serif" font-size="30" letter-spacing="1" fill="#fcfbf8">YS</text>
+</svg>
